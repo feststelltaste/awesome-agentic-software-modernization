@@ -72,6 +72,8 @@ The goal is to help human experts with intelligent agents that can explore, anal
 
 - [André Lindenberg: Modernizing legacy IT systems with n8n, Agents & MCP integration (May 2025)](https://www.youtube.com/watch?v=QKICld_iwcQ) - Meetup session on using n8n workflows, agentic orchestration, and Model Context Protocol integration to accelerate modernization of legacy IT systems via a "Decompose, Transform, Synthesize" workflow.
 
+- [Calvin Smith: Refactoring COBOL to Java with Agentic AI and an Iterative Refinement Workflow (January 2026)](https://www.youtube.com/watch?v=4LUtguF160A) - An experience report using AI agents (OpenHands) to migrate legacy COBOL to Java. Calvin demonstrates how OpenHands combines agentic orchestration with traditional modernization techniques, specifically an iterative refinement loop (with Engineer and Critic agents) and snapshot testing (for cross-language functional equivalence) to ensure business logic is preserved across the transformation.
+
 - [Nick Tune: Reverse Engineering Your Software Architecture with Claude Code to Help Claude Code (October 2025)](https://medium.com/nick-tune-tech-strategy-blog/reverse-engineering-your-software-architecture-with-claude-code-to-help-claude-code-1746a7b941bc) - A experiment demonstrating how to use Claude Code as an AI agent to reverse engineer and analyze software architecture, helping to better understand legacy systems.
 
 
