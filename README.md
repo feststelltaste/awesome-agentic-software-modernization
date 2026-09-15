@@ -87,6 +87,8 @@ The goal is to help human experts with intelligent agents that can explore, anal
 
 - [Jorrik Klijnsma: AI-Driven Code Refactoring - Improving Legacy Codebases Automatically (April 2025)](https://www.youtube.com/watch?v=u8tvVxUOwvY) - Explores how AI-powered code refactoring can modernize cluttered codebases, from deciphering code DNA to performing digital reconstructive surgery. Covers real-world success stories, current limitations, and practical tools. ([prompts & scripts](https://github.com/jorrikklijnsma/trail-buddy/tree/main/PROMPTS_AND_SCRIPTS))
 
+- [Addy Osmani: Brownfield Agentic Engineering (September 2026)](https://addyo.substack.com/p/brownfield-agentic-engineering) - Pragmatic playbook for running agents against brownfield codebases. Introduces a "zones" framework (green/yellow/red risk areas), argues for writing down implicit constraints agents can't infer from code, producing durable comprehension memos so archaeology isn't repeated by every new agent session, starting with zero-risk characterization tests, and only parallelizing agents once review processes are solid.
+
 
 ### 🧰 Tools & Frameworks
 
